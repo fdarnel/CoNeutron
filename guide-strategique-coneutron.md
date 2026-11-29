@@ -1,6 +1,6 @@
 # Guide Stratégique : Maîtriser CoNeutron
 
-**CoNeutron** est une variante inversée (proposée par Mark Owen et Julian Richardson) du jeu abstrait *Neutron* (https://en.wikipedia.org/wiki/Neutron_(game)). Contrairement au jeu original où vous devez rapatrier le Neutron dans votre camp, **votre objectif est ici de propulser le Neutron sur la rangée de départ de votre adversaire** (la ligne 5 pour les Bleus, la ligne 1 pour les Rouges).
+**CoNeutron** est une variante inversée (proposée par Mark Owen et Julian Richardson) du jeu abstrait *Neutron* (https://fr.wikipedia.org/wiki/Neutron_(jeu)). Contrairement au jeu original où vous devez rapatrier le Neutron dans votre camp, **votre objectif est ici de propulser le Neutron sur la rangée de départ de votre adversaire** (la ligne 5 pour les Bleus, la ligne 1 pour les Rouges).
 
 ---
 

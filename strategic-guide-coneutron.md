@@ -1,6 +1,6 @@
 # Strategy Guide: Mastering CoNeutron
 
-**CoNeutron** is an inverted variant (created by Mark Owen and Julian Richardson) of the abstract strategy game *Neutron* (https://fr.wikipedia.org/wiki/Neutron_(jeu)). Unlike the original game where you must bring the Neutron back to your own home row, **your goal here is to propel the Neutron onto your opponent's starting row** (row 5 for Blue, row 1 for Red).
+**CoNeutron** is an inverted variant (created by Mark Owen and Julian Richardson) of the abstract strategy game *Neutron* (https://en.wikipedia.org/wiki/Neutron_(game)). Unlike the original game where you must bring the Neutron back to your own home row, **your goal here is to propel the Neutron onto your opponent's starting row** (row 5 for Blue, row 1 for Red).
 
 ---
 
